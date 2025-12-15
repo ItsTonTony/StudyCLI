@@ -1,0 +1,7 @@
+{
+  "id" : "4c866791-84ee-48d3-9805-f77a7c5eb9b0",
+  "question" : "What is the main benefit of using the Adapter pattern?",
+  "answer" : "It allows incompatible interfaces to work together by converting one interface into another.",
+  "createdAt" : "2025-12-15T14:04:21.251794Z",
+  "updatedAt" : "2025-12-15T14:04:21.251794Z"
+}

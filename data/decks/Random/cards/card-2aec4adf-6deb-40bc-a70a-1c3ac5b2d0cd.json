@@ -1,0 +1,7 @@
+{
+  "id" : "2aec4adf-6deb-40bc-a70a-1c3ac5b2d0cd",
+  "question" : "What is the Observer pattern?",
+  "answer" : "Defines a one-to-many dependency so that when one object changes state, all its dependents are notified.",
+  "createdAt" : "2025-12-15T14:04:21.239255Z",
+  "updatedAt" : "2025-12-15T14:04:21.239255Z"
+}

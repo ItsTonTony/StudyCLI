@@ -1,0 +1,7 @@
+{
+  "id" : "2e1ade40-cef1-4d40-b1ba-c066896a760c",
+  "question" : "How does the Facade pattern simplify subsystem usage?",
+  "answer" : "It hides the complexities of the subsystem by exposing a single unified interface.",
+  "createdAt" : "2025-12-15T14:04:21.244346Z",
+  "updatedAt" : "2025-12-15T14:04:21.244346Z"
+}

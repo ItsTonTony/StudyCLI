@@ -1,0 +1,7 @@
+{
+  "id" : "0a651ce1-7ef3-4941-8803-1cc797bba3f2",
+  "question" : "What is the Singleton pattern?",
+  "answer" : "Ensures a class has only one instance and provides a global access point.",
+  "createdAt" : "2025-12-15T14:04:21.243351Z",
+  "updatedAt" : "2025-12-15T14:04:21.243352Z"
+}

@@ -1,0 +1,7 @@
+{
+  "id" : "2c21aa01-e20b-438e-91d2-96155ee3f2ea",
+  "question" : "What is the Proxy pattern?",
+  "answer" : "Provides a surrogate or placeholder for another object to control access, reduce cost, or add functionality.",
+  "createdAt" : "2025-12-15T14:04:21.241286Z",
+  "updatedAt" : "2025-12-15T14:04:21.241289Z"
+}
